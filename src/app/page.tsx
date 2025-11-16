@@ -1,9 +1,21 @@
-import React from 'react'
-
-const page = () => {
+import React from "react";
+import Link from "next/link";
+const Home = () => {
   return (
-    <div>Home page</div>
-  )
-}
+    <div className="min-h-screen bg-linear-to-br from-blue-50 to-indigo-100 flex flex-col items-center justify-center p-6">
+      <div className="text-center">
+        <h1 className="text-5xl font-bold text-grey-800 mb-6">
+          Welcome to the dashboard app
+        </h1>
 
-export default page
+        <p className="text-lg text-grey-600 mb-8">
+          Manage your tasks, track anakytics and stay organized with our
+          powerful dashboard
+        </p>
+         <Link className="inline-flex items-center justify-center bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors shadow-lg hover:shadow-xl" href="/dashboard">Go to the dashboard</Link>
+      </div>
+    </div>
+  );
+};
+
+export default Home;
